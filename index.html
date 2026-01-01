@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Showcase</title>
+   <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <header>
+        <h1>Product Showcase</h1>
+        <img src="images/mobile.webp" alt="mobile.webp">
+        <nav>
+            <a href="#Home">Home</a>
+            <a href="#Product">Product</a>
+            <a href="#Contact Us">Contact Us</a>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h1>Welcome to Our Product Showcase</h1>
+        <p>Discover our amazing products below.</p>
+    </section>
+
+    <section id="products">
+        <h2>Product Catalog</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Product Name</th>
+                    <th>Price</th>
+                    <th>Description</th>
+                    <th>Image</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Laptop</td>
+                    <td>$999</td>
+                    <td>A high-performance laptop for work and play.</td>
+                    <td>
+                        <picture>
+                            <source media="(max-width: 200px)" >
+                            <img src="images/lap.webp" alt="Lap.webp">
+                        </picture>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Smartphone</td>
+                    <td>$699</td>
+                    <td>Latest smartphone with advanced features.</td>
+                    <td>
+                        <picture>
+                            <source media="(max-width: 200px)" >
+                            <img src="images/mobile.webp" alt="Smartphone">
+                        </picture>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Headphones</td>
+                    <td>$199</td>
+                    <td>Noise-cancelling wireless headphones.</td>
+                    <td>
+                        <picture>
+                            <source media="(max-width: 200px)" >
+                            <img src="images/headphone.webp" alt="Headphones">
+                        </picture>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Tablet</td>
+                    <td>$499</td>
+                    <td>Portable tablet for entertainment and productivity.</td>
+                    <td>
+                        <picture>
+                            <source media="(max-width: 200px)" >
+                            <img src="images/tablet.webp" alt="Tablet">
+                        </picture>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Product Video Demonstration</h2>
+        <video controls>
+            <source src="videos/demo.png" >
+            Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <section id="contact">
+        <h2>Customer Inquiry Form</h2>
+        <form action="#" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required maxlength="50">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="product">Product of Interest:</label>
+            <select id="product" name="product" required>
+                <option value="">Select a product</option>
+                <option value="Laptop">Laptop</option>
+                <option value="Smartphone">Smartphone</option>
+                <option value="Headphones">Headphones</option>
+                <option value="Tablet">Tablet</option>
+            </select>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required maxlength="500"></textarea>
+
+            <input type="submit" value="Submit Inquiry">
+        </form>
+    </section>
+
+    <section>
+        <h2>Testimonials</h2>
+        <p>
+            "This laptop has transformed my work efficiency. Highly recommend!" 
+        </p>
+        <p>
+            "The smartphone's camera quality is outstanding. Great purchase!" 
+        </p>
+    </section>
+
+    <footer>
+        <p>Contact Us: Email: info@company.com | Phone: 632-456-7890</p>
+        <p>Follow us on: 
+            <a href="#">Facebook </a> | 
+            <a href="#">Twitter </a> |
+            <a href="#">Instagram</a>
+        </p>
+    </footer>
+
+</body>
+</html>
